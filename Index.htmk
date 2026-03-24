@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 Beast-Mode Coding Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+            box-shadow: 0 10px 30px -10px rgba(56, 189, 248, 0.3);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .category-badge {
+            background: rgba(56, 189, 248, 0.1);
+            color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+
+        .progress-bar {
+            height: 8px;
+            border-radius: 4px;
+            background: #334155;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            width: 0%;
+            transition: width 1s ease-out;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <!-- Header Section -->
+    <header class="max-w-7xl mx-auto px-6 pt-12 pb-8 text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wide uppercase category-badge rounded-full">
+            Version 2025.1
+        </div>
+        <h1 class="text-5xl md:text-6xl font-extrabold mb-4">
+            🚀 <span class="gradient-text">Beast-Mode</span> Coding
+        </h1>
+        <p class="text-slate-400 text-lg max-w-2xl mx-auto">
+            The ultimate curated dashboard for dominating technical interviews and competitive programming contests.
+        </p>
+
+        <!-- Progress Tracker Mockup -->
+        <div class="max-w-md mx-auto mt-10 p-4 rounded-xl glass-card">
+            <div class="flex justify-between text-sm mb-2">
+                <span class="font-medium">Overall Mastery</span>
+                <span id="progress-text">0% Complete</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- SECTION: Core Learning -->
+        <div class="col-span-1 lg:col-span-3 mt-8 mb-4">
+            <h2 class="text-2xl font-bold flex items-center gap-2">
+                <i class="fas fa-trophy text-yellow-500"></i> Core Practice (Must-Use Daily)
+            </h2>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl flex flex-col h-full">
+            <div class="flex justify-between items-start mb-4">
+                <div class="text-3xl"><i class="fas fa-code text-blue-400"></i></div>
+                <input type="checkbox" class="w-5 h-5 accent-blue-500 cursor-pointer item-check">
+            </div>
+            <h3 class="text-xl font-bold mb-2">LeetCode</h3>
+            <p class="text-slate-400 text-sm mb-6 flex-grow">King of interview prep. Focus on Premium tags and the "Top 100 Liked" list.</p>
+            <a href="https://leetcode.com" target="_blank" class="w-full py-2 bg-blue-600 hover:bg-blue-500 text-center rounded-lg font-semibold transition">Visit Platform</a>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl flex flex-col h-full">
+            <div class="flex justify-between items-start mb-4">
+                <div class="text-3xl"><i class="fas fa-terminal text-green-400"></i></div>
+                <input type="checkbox" class="w-5 h-5 accent-blue-500 cursor-pointer item-check">
+            </div>
+            <h3 class="text-xl font-bold mb-2">Codeforces</h3>
+            <p class="text-slate-400 text-sm mb-6 flex-grow">Improve speed and algorithmic depth. Aim for Pupil → Expert → Master.</p>
+            <a href="https://codeforces.com" target="_blank" class="w-full py-2 bg-slate-700 hover:bg-slate-600 text-center rounded-lg font-semibold transition">Go Compete</a>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl flex flex-col h-full">
+            <div class="flex justify-between items-start mb-4">
+                <div class="text-3xl"><i class="fas fa-route text-purple-400"></i></div>
+                <input type="checkbox" class="w-5 h-5 accent-blue-500 cursor-pointer item-check">
+            </div>
+            <h3 class="text-xl font-bold mb-2">NeetCode.io</h3>
+            <p class="text-slate-400 text-sm mb-6 flex-grow">Best structured roadmap. Follow the "NeetCode 150" and "NeetCode All."</p>
+            <a href="https://neetcode.io" target="_blank" class="w-full py-2 bg-slate-700 hover:bg-slate-600 text-center rounded-lg font-semibold transition">Follow Roadmap</a>
+        </div>
+
+        <!-- SECTION: Advanced -->
+        <div class="col-span-1 lg:col-span-3 mt-12 mb-4">
+            <h2 class="text-2xl font-bold flex items-center gap-2">
+                <i class="fas fa-fire text-orange-500"></i> Advanced & Beast-Mode
+            </h2>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+            <h4 class="font-bold text-blue-400 text-xs uppercase tracking-widest mb-2">Encyclopedia</h4>
+            <h3 class="text-lg font-bold mb-2">CP-Algorithms</h3>
+            <p class="text-slate-400 text-sm mb-4">The ultimate guide for complex algorithms.</p>
+            <a href="https://cp-algorithms.com" target="_blank" class="text-sm font-bold text-white hover:underline">Explore <i class="fas fa-arrow-right ml-1"></i></a>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+            <h4 class="font-bold text-green-400 text-xs uppercase tracking-widest mb-2">Free Course</h4>
+            <h3 class="text-lg font-bold mb-2">USACO Guide</h3>
+            <p class="text-slate-400 text-sm mb-4">Bronze to Platinum roadmap for competitive coding.</p>
+            <a href="https://usaco.guide" target="_blank" class="text-sm font-bold text-white hover:underline">Explore <i class="fas fa-arrow-right ml-1"></i></a>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+            <h4 class="font-bold text-red-400 text-xs uppercase tracking-widest mb-2">Math Brain</h4>
+            <h3 class="text-lg font-bold mb-2">Project Euler</h3>
+            <p class="text-slate-400 text-sm mb-4">Deep mathematical challenges for logic training.</p>
+            <a href="https://projecteuler.net" target="_blank" class="text-sm font-bold text-white hover:underline">Explore <i class="fas fa-arrow-right ml-1"></i></a>
+        </div>
+
+        <!-- SECTION: System Design -->
+        <div class="col-span-1 lg:col-span-3 mt-12 mb-4">
+            <h2 class="text-2xl font-bold flex items-center gap-2">
+                <i class="fas fa-sitemap text-indigo-400"></i> System Design
+            </h2>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl col-span-1 md:col-span-2 lg:col-span-1">
+            <h3 class="text-xl font-bold mb-2">ByteByteGo</h3>
+            <p class="text-slate-400 text-sm mb-4">Alex Xu's visual breakdowns. Best modern content for 2025.</p>
+            <a href="https://bytebytego.com" target="_blank" class="text-blue-400 font-semibold hover:text-blue-300">bytebytego.com</a>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+            <h3 class="text-xl font-bold mb-2">Design Primer</h3>
+            <p class="text-slate-400 text-sm mb-4">The #1 free GitHub repository for massive scale architectures.</p>
+            <a href="https://github.com/donnemartin/system-design-primer" target="_blank" class="text-blue-400 font-semibold hover:text-blue-300">GitHub Repo</a>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+            <h3 class="text-xl font-bold mb-2">Grokking</h3>
+            <p class="text-slate-400 text-sm mb-4">The classic interactive course for high-level interview prep.</p>
+            <a href="https://educative.io" target="_blank" class="text-blue-400 font-semibold hover:text-blue-300">educative.io</a>
+        </div>
+
+        <!-- SECTION: Tools & Books -->
+        <div class="col-span-1 lg:col-span-2 mt-12">
+            <h2 class="text-2xl font-bold mb-6">📺 Top Mentors</h2>
+            <div class="grid grid-cols-2 gap-4">
+                <a href="https://youtube.com/@NeetCode" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-slate-800 transition">
+                    <i class="fab fa-youtube text-red-500 text-xl"></i>
+                    <span>NeetCode</span>
+                </a>
+                <a href="https://youtube.com/@takeUforward" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-slate-800 transition">
+                    <i class="fab fa-youtube text-red-500 text-xl"></i>
+                    <span>Striver</span>
+                </a>
+                <a href="#" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-slate-800 transition">
+                    <i class="fab fa-youtube text-red-500 text-xl"></i>
+                    <span>Abdul Bari</span>
+                </a>
+                <a href="#" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-slate-800 transition">
+                    <i class="fab fa-youtube text-red-500 text-xl"></i>
+                    <span>Errichto</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-span-1 mt-12">
+            <h2 class="text-2xl font-bold mb-6">📚 Beast Library</h2>
+            <ul class="space-y-3 text-slate-400 text-sm">
+                <li class="flex items-center gap-2"><i class="fas fa-book text-indigo-400"></i> Introduction to Algorithms (CLRS)</li>
+                <li class="flex items-center gap-2"><i class="fas fa-book text-indigo-400"></i> Designing Data-Intensive Apps</li>
+                <li class="flex items-center gap-2"><i class="fas fa-book text-indigo-400"></i> Cracking the Coding Interview</li>
+                <li class="flex items-center gap-2"><i class="fas fa-book text-indigo-400"></i> Competitive Programming 4</li>
+            </ul>
+        </div>
+
+    </main>
+
+    <footer class="max-w-7xl mx-auto px-6 mt-20 pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+        <p>Stay Consistent. If you master 50% of this, you'll dominate.</p>
+    </footer>
+
+    <script>
+        // Progress Logic
+        const checkboxes = document.querySelectorAll('.item-check');
+        const progressFill = document.getElementById('progress-fill');
+        const progressText = document.getElementById('progress-text');
+
+        function updateProgress() {
+            const checked = Array.from(checkboxes).filter(cb => cb.checked).length;
+            const percentage = Math.round((checked / checkboxes.length) * 100);
+            progressFill.style.width = percentage + '%';
+            progressText.innerText = percentage + '% Complete';
+            
+            // Save state
+            const state = Array.from(checkboxes).map(cb => cb.checked);
+            localStorage.setItem('beast_coder_progress', JSON.stringify(state));
+        }
+
+        // Load state
+        const savedState = JSON.parse(localStorage.getItem('beast_coder_progress'));
+        if (savedState) {
+            checkboxes.forEach((cb, index) => {
+                if (savedState[index]) cb.checked = true;
+            });
+        }
+
+        checkboxes.forEach(cb => cb.addEventListener('change', updateProgress));
+        
+        // Initial load
+        window.onload = updateProgress;
+    </script>
+</body>
+</html>
+
+              
